@@ -259,8 +259,8 @@ Memecah action item menjadi objek dengan tugas, PIC, dan deadline agar dapat div
 
 # AI Usage
 
-**AI tools yang digunakan:** OpenCode (AI coding assistant). Cantumkan tool lain hanya jika memang digunakan saat pengerjaan pribadi.
+**AI tools yang digunakan:** OpenCode (AI coding assistant).
 
-**AI membantu bagian apa?** Penyusunan schema Pydantic, endpoint FastAPI, variasi prompt, skrip pengujian, debugging konfigurasi, dan dokumentasi.
+**AI membantu bagian apa?** Penyusunan variasi prompt, skrip pengujian, debugging konfigurasi, dan dokumentasi.
 
 **Bagian apa yang ditentukan atau diperbaiki setelah melihat hasil AI?** Pemilihan tiga field sesuai use case, migrasi provider ke Groq dan model yang tersedia, serta pengetatan constraint berdasarkan failure case live yang tercatat di atas.
